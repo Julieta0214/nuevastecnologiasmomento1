@@ -28,9 +28,9 @@ def registrar_nota():
     except ValueError:
         print(" Debe ingresar un número válido.")
 
-  def ver_promedio():
+def ver_promedio():
     nombre = input("Ingrese el nombre del estudiante: ")
-    
+   
     if nombre not in estudiantes:
         print(" El estudiante no está registrado.")
         return
@@ -49,4 +49,16 @@ while True:
     print("3. Ver promedio")
     print("4. Salir")
 
-   
+    opcion = int(input("Ingrese una opcion: "))
+
+    match opcion:
+        case 1:
+            registrar_ingreso()
+        case 2:
+            registrar_nota()
+        case 3:
+            ver_promedio()
+        case 4: 
+           break
+        case _:
+            print("Opción inválida")
